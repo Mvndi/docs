@@ -18,7 +18,7 @@ No further tips here, the vast majority of the wiki is written for this game-mod
 ![pvp-practice](../assets/guides-misc/pvp-practice-team-selection.png)
 A constant kit PvP battle between two teams. Upon joining, you can choose a team to fight for. Every player is brought to a level ground with the same stats and given a chance to practice PvP with no end, as long as there are other players to fight against.
 
-To join, interact with the mannequin on the right, or use the compass server selector in your inventory and choose *PvP practice*, or input the command `/queue survival`.
+To join, interact with the mannequin on the right, or use the compass server selector in your inventory and choose *PvP practice*, or input the command `/queue pvp`.
 
 [Read more about the commands in this game mode, the kits, and the maps.](pvp-practice.md)
 
