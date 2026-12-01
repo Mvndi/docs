@@ -20,7 +20,7 @@ A constant kit PvP battle between two teams. Upon joining, you can choose a team
 
 To join, interact with the mannequin on the right, or use the compass server selector in your inventory and choose *PvP practice*, or input the command `/queue survival`.
 
-[Read more about the commands in this game mode, the kits, and maps.](pvp-practice.md)
+[Read more about the commands in this game mode, the kits, and the maps.](pvp-practice.md)
 
 
 
@@ -31,6 +31,3 @@ When announced on the #announcements channel on the [Mvndi Discord](../welcome.m
 When a siege event is taking place, it will replace the usual PvP practice. To join, interact with the mannequin on the right.
 
 [Attribute XP](guides.md#attribute-xp-in-short) earned by getting kills in this game-mode **transfers** to the main [Mvndicraft Towny server](#mvndicraft-towny-geopol), which is why this is an opportunity not only to practice and get acquainted with the siege weapons, but to grow strong fast. This is why your level from the Geopol gamemode shows even though your stats from the Geopol server are not brought over.
-
-/home/gandr/Projects/docs/src/guides/pvp-practice.md
-/home/gandr/Projects/docs/src/guides/gamemodes.md
