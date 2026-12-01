@@ -20,17 +20,7 @@ A constant kit PvP battle between two teams. Upon joining, you can choose a team
 
 To join, interact with the mannequin on the right, or use the compass server selector in your inventory and choose *PvP practice*, or input the command `/queue survival`.
 
-Upon joining, you will be prompted to join a team. You can use `/pvp join` to switch teams without quitting the game-mode.
-
-Upon death or when using the command `/pvp kit` you'll be able to choose a kit to fight with. Killing or assisting in kills earns you points, which you can spend on better kits.
-
-To see your stats beyond just the current round, do `/pvp stats`. This will tell you your career lifetime stats: kills, deaths, K/D ratio, and assists.
-
-To spectate you can do `/pvp leave`.
-
-At the end of each round, a vote takes place for the next map.
-
-At any time you can request to duel someone with the `/duel` commands: `/duel request <player>`. You will then be prompted to choose the class that the duel will be held between.
+[Read more about the commands in this game mode, the kits, and maps.](pvp-practice.md)
 
 
 
@@ -41,3 +31,6 @@ When announced on the #announcements channel on the [Mvndi Discord](../welcome.m
 When a siege event is taking place, it will replace the usual PvP practice. To join, interact with the mannequin on the right.
 
 [Attribute XP](guides.md#attribute-xp-in-short) earned by getting kills in this game-mode **transfers** to the main [Mvndicraft Towny server](#mvndicraft-towny-geopol), which is why this is an opportunity not only to practice and get acquainted with the siege weapons, but to grow strong fast. This is why your level from the Geopol gamemode shows even though your stats from the Geopol server are not brought over.
+
+/home/gandr/Projects/docs/src/guides/pvp-practice.md
+/home/gandr/Projects/docs/src/guides/gamemodes.md
