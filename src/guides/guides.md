@@ -42,7 +42,7 @@
 
 To make money smelt, kill, fish, mine, farm crops etc.
 
-Money gained from such actions is shown as an action bar message, which is a message above your hotbar. You gain more money from engaging in an activity asociated with a profession that you have, for example, farmers get way more 
+Money gained from such actions is shown as an action bar message, which is a message above your hotbar. You gain more money from engaging in an activity asociated with a profession that you have, for example, farmers get more money from harvesting than non-farmers.
 
 ### Profession XP in short
 

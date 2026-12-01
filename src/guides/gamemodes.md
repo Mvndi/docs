@@ -7,6 +7,7 @@
 
 
 ## Mvndicraft Towny Geopol
+![world-map](../assets/guides-misc/world-map.png)
 The primary experience of Mvndi. Build your town up and fight on a 1:200 map of Europe, North Africa and West Asia. Uses Towny as its territory management system.
 
 To join, interact with the mannequin on the left, or use the compass server selector in your inventory and choose *Eurasia Geopol*, or input the command `/queue survival`.
