@@ -1,9 +1,21 @@
 # Game Modes
+<table style="margin: auto; font-size: 1.5em; border-collapse: collapse;">
+    <tr>
+        <th style="padding: 0.5em 1em; border: 2px solid var(--quote-border, #888);">
+            <a href="#mvndicraft-towny-geopol">Towny</a>
+        </th>
+        <th style="padding: 0.5em 1em; border: 2px solid var(--quote-border, #888);">
+            <a href="#pvp-practice">PvP</a>
+        </th>
+        <th style="padding: 0.5em 1em; border: 2px solid var(--quote-border, #888);">
+            <a href="#siege-event">Siege Event</a>
+        </th>
+    </tr>
+</table>
+<br>
 
 ![lobby-spawn](../assets/guides-misc/lobby-spawn.png)
-1. [Mvndicraft Towny Geopol](#mvndicraft-towny-geopol)
-2. [PvP Practice](#pvp-practice)
-3. [PvP Event](#siege-event)
+
 
 
 ## Mvndicraft Towny Geopol

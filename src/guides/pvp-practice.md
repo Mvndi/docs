@@ -11,9 +11,9 @@ To see your stats beyond just the current round, do `/pvp stats`. This will tell
 
 To spectate you can do `/pvp leave`. This command leaves the team you are in and places you in spectator mode.
 
-At the end of each round, a vote takes place for the next map.
+At the end of each round, a vote takes place for the next map. Big suporters of Mvndi have big votes.
 
-At any time you can request to duel someone with the `/duel` commands: `/duel request <player>`. You will then be prompted to choose the class that the duel will be held between.
+At any time you can request to duel someone with the `/duel` commands: `/duel request <player>`. You will then be prompted to choose the class that the duel will be held with.
 
 
 
