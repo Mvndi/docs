@@ -26,8 +26,8 @@ To join, interact with the mannequin on the right, or use the compass server sel
 
 ## Siege Event
 ![siege-event-announcement-example](../assets/guides-misc/event-announcement-example.png)
-When announced on the #announcements channel on the [Mvndi Discord](../welcome.md#information), usually on Saturdays without a war session on the [main Mvndicraft Towny server](#mvndicraft-towny-geopol), a siege event takes place. This splits players into two camps with separate kits according to the theme of the team chosen. One camp will be the defenders, with the task to defend their settlement, and the other team will be the assault team. Much like in PvP practice, players are brought to the same stats.
+When announced on the #announcements channel on the [Mvndi Discord](../welcome.md#information), usually on Saturdays without a war session on the [main Mvndicraft Towny server](#mvndicraft-towny-geopol), a siege event takes place. This splits players into two camps with separate kits according to the theme of the team chosen. One camp will be the defenders, with the task to defend their settlement, and the other team will be the assault team. Much like in PvP practice, players are brought to a level playing field here, with your stats from [survival](#mvndicraft-towny-geopol) not having any impact here.
 
 When a siege event is taking place, it will replace the usual PvP practice. To join, interact with the mannequin on the right.
 
-[Attribute XP](guides.md#attribute-xp-in-short) earned by getting kills in this game-mode **transfers** to the main [Mvndicraft Towny server](#mvndicraft-towny-geopol), which is why this is an opportunity not only to practice and get acquainted with the siege weapons, but to grow strong fast. This is why your level from the Geopol gamemode shows even though your stats from the Geopol server are not brought over.
+[Attribute XP](guides.md#attribute-xp-in-short) earned by getting kills in this game-mode **transfers** to the main [Mvndicraft Towny server](#mvndicraft-towny-geopol), which is why this is an opportunity not only to practice and get acquainted with the siege weapons, but to grow strong fast. 
