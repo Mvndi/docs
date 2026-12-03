@@ -1,4 +1,4 @@
-function updateElapsedCounters() {
+function updateElapsedCounter() {
     const counters = document.querySelectorAll(".elapsed-value");
 
     counters.forEach(counter => {
@@ -28,5 +28,11 @@ function updateElapsedCounters() {
     });
 }
 
-updateElapsedCounters();
-setInterval(updateElapsedCounters, 60000);
+window.startElapsedCounter = function() {
+    updateElapsedCounter();
+    setInterval(updateElapsedCounter, 60000);
+}
+
+if (document.querySelector("[data-enable-elapsed-counter]")) {
+    window.startElapsedCounter();
+}

@@ -22,12 +22,12 @@
     }
 </style>
 
-<div class="elapsed-counter">
-    <span
-        class="elapsed-value"
-        data-since="2026-02-20T19:00:00Z"
-    >Running as a single iteration since:<br> 20th of February, 2026</span>
+<div class="elapsed-counter" data-enable-elapsed-counter>
+    <span class="elapsed-value" data-since="2026-02-20T19:00:00Z">
+        Running as a single continuous iteration since 20th of February, 2026
+    </span>
 </div>
+
 
 [TLDR FAQ GUIDE](./guides/guides.md)
 
@@ -57,3 +57,4 @@ Versions 1.21.11/26.3 - no mods required
 ### Affiliation Disclaimer
 
 - We are not affiliated with Mojang and/or Microsoft.
+
