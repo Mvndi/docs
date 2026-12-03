@@ -1,19 +1,20 @@
 # PvP Practice
 
-## Commands explained verbosely
+## Commmands and their usage explained verbosely
+<sub>[Command list without explanation here](#list-of-commands)</sub>
 
-Upon joining, you will be prompted to join a team. You can use `/pvp join` to switch teams without quitting the game-mode.
+Upon joining, you will be prompted to join a team. After this, you can use `/pvp join` to switch teams without quitting the game-mode.
 
 
-When just joining, on death, or when using the command `/pvp kit` you'll be able to choose a kit to fight with. Killing or assisting in kills earns you points, which you can spend to choose different kits.
+When just joining, on death, or when using the command `/pvp kit` while in your spawn area, you'll be able to choose a kit to fight with. Killing or assisting in kills earns you points, which you can spend to choose different [kits](#kits).
 
 To see your stats beyond just the current round, do `/pvp stats`. This will tell you your career lifetime stats: kills, deaths, K/D ratio, and assists.
 
 To spectate you can do `/pvp leave`. This command leaves the team you are in and places you in spectator mode.
 
-At the end of each round, a vote takes place for the next map. Big suporters of Mvndi have big votes.
+At the end of each round, a vote takes place for the next map. **Big** suporters of Mvndi have **big** votes.
 
-At any time you can request to duel someone with the `/duel` commands: `/duel request <player>`. You will then be prompted to choose the class that the duel will be held with.
+At any time you can request to duel someone with the `/duel` commands: `/duel request <player>`. You will then be prompted to choose the class that the duel will be held with. The player you proposed a duel to will be able to accept or deny the request.
 
 
 
@@ -124,8 +125,8 @@ At any time you can request to duel someone with the `/duel` commands: `/duel re
         </ul>
     </div>
     <div class="pvp-kit-images">
-        <img src="../assets/guides-misc/pvp-kit-images/man-at-arms-sword.JPEG" alt="Man at Arms kit">
-        <img src="../assets/guides-misc/pvp-kit-images/man-at-arms-javelin.JPEG" alt="Man at Arms kit">
+        <img src="../assets/guides-misc/pvp-kit-images/man-at-arms-sword.JPEG" alt="Man at Arms with sword">
+        <img src="../assets/guides-misc/pvp-kit-images/man-at-arms-javelin.JPEG" alt="Man at Arms with javelin">
     </div>
 </div>
 
