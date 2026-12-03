@@ -8,7 +8,10 @@ title = "Mvndicraft"
 mathjax-support = true
 preferred-dark-theme = "ayu"
 additional-css = ["theme/custom.css"]
-additional-js = ["theme/custom.js"]
+additional-js = [
+    "theme/custom.js",
+    "theme/pvp-kit-lightbox.js"
+    ]
 
 [output.html.print]
 enable = false
