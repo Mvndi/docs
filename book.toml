@@ -11,6 +11,7 @@ additional-css = ["theme/custom.css"]
 additional-js = [
     "theme/custom.js",
     "theme/pvp-kit-lightbox.js"
+    "theme/elapsed-time.js"
     ]
 
 [output.html.print]

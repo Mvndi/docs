@@ -2,6 +2,33 @@
 
 ![aether](assets/aether.png)
 
+
+<style>
+    .elapsed-counter {
+        display: block;
+        text-align: center;
+        font-size: 1.5em;
+        font-weight: 600;
+        line-height: 1.5;
+        margin: 2em auto;
+        padding: 0.75em 1em;
+        max-width: 900px;
+    }
+
+    .elapsed-time {
+        display: block;
+        font-size: 1.5em;
+        font-weight: 600;
+    }
+</style>
+
+<div class="elapsed-counter" data-enable-elapsed-counter>
+    <span class="elapsed-value" data-since="2026-02-20T19:00:00Z">
+        Running as a single continuous iteration since 20th of February, 2026
+    </span>
+</div>
+
+
 [TLDR FAQ GUIDE](./guides/guides.md)
 
 ## Information
@@ -30,3 +57,4 @@ Versions 1.21.11/26.3 - no mods required
 ### Affiliation Disclaimer
 
 - We are not affiliated with Mojang and/or Microsoft.
+
