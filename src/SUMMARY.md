@@ -1,6 +1,8 @@
 # Summary
 
 - [Welcome](./welcome.md)
+  - [Game Modes](./guides/gamemodes.md)
+    -  [PvP Practice](./guides/pvp-practice.md)
 - [Rules](./rules.md)
   - [Appeals](./appeals.md)
 - [Guides](./guides/guides.md)

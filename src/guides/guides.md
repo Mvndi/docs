@@ -27,22 +27,22 @@
 #### Things that may be different from vanilla or other Towny servers
 
 - There is no `/tpa`
-  - The typical towny command `/t spawn` exists
+  - The typical towny command `/t spawn` exists, which takes you to your town's spawn point
   - For long distance travel `/twp` commands exist, see [towny waypoints](./towny_waypoints.md) and [traveling to a waypoint](./towny_waypoints.md#traveling-to-a-waypoint)
 - The crafting of most weapons and armor is done by someone with the [blacksmith](./professions/blacksmith.md) profession or at least with some of their involvement. As a rule of thumb, if you look in `/recipes` and the crafting table shows as a 3x4 table, that is a recipe for blacksmiths. Cast iron and steel ingots are also made by blacksmiths.
   
    Notable things that are done by blacksmiths:
   - Diamond-tier (steel) and netherite-tier (reinforced steel) tools
-  - Almost any weapon besides the cudgel and shortbow
+  - Almost any weapon besides a few like the cudgel, shortbow
   - Medium and heavy armors
   - Siege weapons, like cannons, ballistas, trebuchets
-- Pay attention to your [equipment load](./combat.md#equip-load) and the armor you wear, it may drown you
+- Pay attention to your [equipment load](./combat.md#equip-load) and the armour you wear, it may drown you: even one piece of armour with the tag `Drown: true` will lead to you sinking in water, and **if your head is submerged, you can't take armour off of you!**
 
 ### Money
 
 To make money smelt, kill, fish, mine, farm crops etc.
 
-Money gained from such actions is shown as an action bar message, which is a message above your hotbar.
+Money gained from such actions is shown as an action bar message, which is a message above your hotbar. You gain more money from engaging in an activity asociated with a profession that you have, for example, farmers get more money from harvesting than non-farmers.
 
 ### Profession XP in short
 

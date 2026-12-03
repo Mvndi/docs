@@ -10,6 +10,7 @@ preferred-dark-theme = "ayu"
 additional-css = ["theme/custom.css"]
 additional-js = [
     "theme/custom.js",
+    "theme/pvp-kit-lightbox.js"
     "theme/elapsed-time.js"
     ]
 
